@@ -1,0 +1,9 @@
+Flask>=3.0,<4
+pymongo>=4.7,<5
+python-dotenv>=1.0
+numpy>=1.26
+scikit-learn>=1.4
+sentence-transformers>=3.3
+requests>=2.32
+pytest>=8.0
+mongomock>=4.1
